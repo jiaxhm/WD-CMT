@@ -25,7 +25,11 @@ The framework consists of:
 
 ## Network Architecture
 
-![WD-CMT network architecture](assets/architecture.png)
+<p align="center">
+  <img src="assets/architecture.png" width="100%">
+</p>
+
+**Fig. 1.** Overview of the proposed WD-CMT network. DSWD refines latent-feature and spatial-wavelet responses; CDS-SJM combines continuous state propagation with an SP-DEM-enhanced Transformer branch. HSIC regularizes inter-branch channel-relation redundancy during training only.
 
 ## Project Structure
 
