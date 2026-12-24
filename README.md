@@ -1,6 +1,18 @@
-# WD-CMT
+# WD-CMT: Wavelet Decoupling and Complementary Mamba–Transformer Modeling for Hyperspectral Image Classification
 
-PyTorch implementation of **Wavelet Decoupling and Complementary Mamba–Transformer Modeling for Hyperspectral Image Classification**.
+# Wavelet Decoupling and Complementary Mamba–Transformer Modeling for Hyperspectral Image Classification
+
+**Wenkang Liao, Xiaohong Jia, Tong Tong, Guanghui Yan, and Yao Zhao**
+
+Official PyTorch implementation of WD-CMT.
+
+🎉 Our paper has been accepted by **IEEE Geoscience and Remote Sensing Letters (IEEE GRSL)**.
+
+## Abstract
+
+State space models (SSMs) capture long-range context for hyperspectral image (HSI) classification, but unified 3D front-ends can prematurely mix spectral features with spatial textures, while sequential scanning limits direct nonlocal associations. We propose wavelet decoupling followed by complementary continuous–discrete modeling. A Dual-branch Spectral-Spatial Wavelet Decoupling (DSWD) module combines latent-feature Haar decomposition and adaptive detail shrinkage with multi-basis spatial wavelets and spatial-detail Mamba processing. A Continuous-Discrete Spectral-Spatial Joint Modeling (CDS-SJM) module couples continuous Mamba propagation with a discrete Transformer path enhanced by a Spatial Pixel-wise Dense Expert Mixer (SP-DEM). Fine-grained Hilbert-Schmidt Independence Criterion (HSIC) regularization is jointly optimized with classification loss to discourage redundant channel-response dependencies during training. Mean overall accuracies reach 92.66%, 98.72%, and 99.43% on HanChuan, LongKou, and Houston2013, respectively. Comparisons and ablations support the complementary roles of wavelet feature refinement, global modeling, and redundancy reduction.
+
+**Index Terms:** Spectral-spatial wavelet decoupling, continuous-discrete joint modeling, expert feature routing, complementary representation learning.
 
 ## Overview
 
