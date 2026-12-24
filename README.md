@@ -1,5 +1,3 @@
-# WD-CMT: Wavelet Decoupling and Complementary Mamba–Transformer Modeling for Hyperspectral Image Classification
-
 # Wavelet Decoupling and Complementary Mamba–Transformer Modeling for Hyperspectral Image Classification
 
 **Wenkang Liao, Xiaohong Jia, Tong Tong, Guanghui Yan, and Yao Zhao**
